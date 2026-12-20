@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Sub-Surface Technologies</title>
+  <desc id="desc">A monochrome e-ink banner with a soft mist field, glass panel and orbiting project diagram.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4f3ed"/>
+      <stop offset=".52" stop-color="#eae9e2"/>
+      <stop offset="1" stop-color="#f1f0e9"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".24"/>
+    </linearGradient>
+    <radialGradient id="mistA">
+      <stop stop-color="#aaa9a1" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#aaa9a1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mistB">
+      <stop stop-color="#fff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="3" r=".55" fill="#252620" opacity=".13"/>
+      <circle cx="9" cy="8" r=".45" fill="#252620" opacity=".1"/>
+    </pattern>
+    <clipPath id="panelClip"><rect x="36" y="32" width="1128" height="276" rx="5"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#paper)"/>
+  <ellipse cx="770" cy="180" rx="420" ry="210" fill="url(#mistA)"/>
+  <ellipse cx="255" cy="95" rx="275" ry="160" fill="url(#mistB)"/>
+  <ellipse cx="1035" cy="280" rx="260" ry="155" fill="url(#mistA)"/>
+  <rect width="1200" height="340" fill="url(#grain)" opacity=".32"/>
+
+  <rect x="36.5" y="32.5" width="1127" height="275" rx="5" fill="url(#glass)" stroke="#30312b" stroke-opacity=".2"/>
+  <g clip-path="url(#panelClip)" fill="none" stroke="#30312b" stroke-opacity=".12">
+    <path d="M-40 258C130 147 241 303 415 188S706 111 844 198s247 112 419-23"/>
+    <path d="M-48 276C122 165 236 320 410 206S702 129 840 216s248 112 420-23"/>
+    <path d="M-52 294C118 183 232 338 406 224S698 147 836 234s250 110 422-25"/>
+  </g>
+
+  <g fill="#292a25" font-family="Arial, Helvetica, sans-serif">
+    <text x="83" y="108" font-size="11" letter-spacing="3.2" opacity=".63">A PERSONAL PROJECT STUDIO</text>
+    <text x="78" y="181" font-size="58" font-weight="400" letter-spacing="-2.7">Sub-Surface Technologies</text>
+    <path d="M84 211h378" stroke="#292a25" stroke-opacity=".3"/>
+    <text x="84" y="246" font-size="11" letter-spacing="2.35" opacity=".62">SOFTWARE  ·  GAMES  ·  MATHEMATICS  ·  MUSIC</text>
+  </g>
+
+  <g transform="translate(1013 170)" fill="none" stroke="#292a25" stroke-opacity=".36">
+    <circle r="86" stroke-opacity=".18"/>
+    <circle r="69" stroke-dasharray="1 5" stroke-linecap="round" stroke-opacity=".36"/>
+    <circle r="48" stroke-opacity=".25"/>
+    <path d="M-76 0h152M0-76v152" stroke-opacity=".12"/>
+    <path d="M0-48 42-24 42 24 0 48-42 24-42-24Z"/>
+    <path d="M0-48 0 0 42 24M-42-24 0 0-42 24M0 0 42-24" stroke-opacity=".3"/>
+  </g>
+  <g fill="#292a25" opacity=".58">
+    <circle cx="1013" cy="122" r="2.5"/><circle cx="1055" cy="146" r="2"/>
+    <circle cx="1055" cy="194" r="2.5"/><circle cx="1013" cy="218" r="1.8"/>
+    <circle cx="971" cy="194" r="2.4"/><circle cx="971" cy="146" r="1.8"/>
+    <circle cx="1013" cy="170" r="2.5"/>
+  </g>
+  <path d="M83 279h1034" stroke="#292a25" stroke-opacity=".14"/>
+</svg>
